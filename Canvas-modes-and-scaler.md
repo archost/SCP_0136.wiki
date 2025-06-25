@@ -1,3 +1,5 @@
+[Ссылка на видео](https://youtu.be/1OwQflHq5kg?si=jIPvL9ppePF5v_cX)
+
 ## Компоненты канваса
 
 ![Pasted image 20250608193503](https://github.com/user-attachments/assets/e2d670a5-358f-464a-9607-09377eddeecb)
